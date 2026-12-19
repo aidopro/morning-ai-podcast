@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>아침을 여는 AI, 사람답게</title>
+    <link>https://aidopro.github.io/morning-ai-podcast/</link>
+    <atom:link href="https://aidopro.github.io/morning-ai-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>최신 AI 뉴스와 바로 써먹는 법, 인문학 한 스푼. AI 기술과 인간의 공존, 그 사이를 유지하며 뒤처지지 않는 자세를 이야기하는 아침 방송입니다.</description>
+    <language>ko-kr</language>
+    <itunes:author>dopro</itunes:author>
+    <itunes:owner>
+      <itunes:name>dopro</itunes:name>
+      <itunes:email>kedotaiji@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aidopro.github.io/morning-ai-podcast/cover.jpg"/>
+    <itunes:category text="Technology"/>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>1회: 보고 듣고 말하는 AI, 확인하는 사람</title>
+      <description>최신 AI 뉴스 세 가지와 바로 써먹는 법, 인문학 한 스푼. AI 기술과 인간의 공존, 그 사이를 유지하며 뒤처지지 않는 자세를 이야기하는 아침 방송입니다.</description>
+      <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-b07776ac-4cfc-4b0d-811e-950d2f415eee.mp3" type="audio/mpeg" length="7228230"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep1-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>452</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
