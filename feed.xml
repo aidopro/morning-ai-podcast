@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>2회: 빨라지는 손, 닫히는 문, 경계를 세우는 사람</title>
+      <description>월요일 한 주 전망. 앤트로픽의 속도 제한, 오픈AI 스카이다이브 윈도우 확대, HSBC의 외부 AI 에이전트 차단. 권한 지도를 그리는 바로 써먹기와 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
+      <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-3fef13a9-6430-419d-a169-1a56e22e9554.mp3" type="audio/mpeg" length="5769820"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep2-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>493</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>1회: 보고 듣고 말하는 AI, 확인하는 사람</title>
       <description>최신 AI 뉴스 세 가지와 바로 써먹는 법, 인문학 한 스푼. AI 기술과 인간의 공존, 그 사이를 유지하며 뒤처지지 않는 자세를 이야기하는 아침 방송입니다.</description>
       <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-b07776ac-4cfc-4b0d-811e-950d2f415eee.mp3" type="audio/mpeg" length="7228230"/>
