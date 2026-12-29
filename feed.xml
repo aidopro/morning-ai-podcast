@@ -15,6 +15,15 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>9회: 설계된 존재, 공감의 순서, 멈춰 묻는 용기</title>
+      <description>화요일 깊이 있는 2인 대담. 제프리 힌턴의 2026년 경고와 2027년 체르노빌 우려, 진화가 아닌 지적 설계로 태어난 존재, 오픈웨이트 규제 논쟁을 AI 실전 빌더 도프로 님과 짚어 봅니다. 바로 써먹는 세 줄 체크와 프랑켄슈타인·나와 너 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
+      <enclosure url="https://aidopro.github.io/morning-ai-podcast/episodes/episode-09.mp3" type="audio/mpeg" length="7542033"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep9-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0900</pubDate>
+      <itunes:duration>471</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>8회: 묻는 손, 치르는 값, 지키는 문</title>
       <description>일요일 한 주 정리와 다음 주 준비. 묻지 않고 짐작하는 에이전트의 한계, 뉴욕 데이터센터 책임법, 관세청 세관신고 웹 해킹. 위임 세 줄 바로 써먹기와 한나 아렌트 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
       <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-c4493e69-a3fa-4504-9b20-3e9d5739bdac.mp3" type="audio/mpeg" length="8057654"/>
