@@ -15,6 +15,33 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>13회: 과정은 자산으로, 몫은 기록으로, 도구는 내 곁으로</title>
+      <description>금요일 창작과 취미, 새해 첫날. 반디캠 AI 플로우의 과정 저장과 재사용, 수노 라이너 노트로 남기는 내 몫의 기록, 내 컴퓨터에서 도는 언슬로스 크리에이티브 스튜디오. 첫 작품 과정 카드 세 칸 바로 써먹기와 레오나르도 다빈치 노트 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
+      <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-a55c9884-d420-4513-96e7-83b267d6d6db.mp3" type="audio/mpeg" length="7785145"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep13-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 07:00:00 +0900</pubDate>
+      <itunes:duration>487</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>12회: 결정은 사람이, 전화는 예의로, 사람은 부를 수 있게</title>
+      <description>목요일 사회와 윤리. 고용노동부 노동분야 인공지능 윤리원칙, 공공분야 AI 에이전트 전화상담 긴급 가이드라인, 캘리포니아 사람 상담 요청권 법 시행. 사람에게 닿는 길 세 줄 바로 써먹기와 마르틴 부버 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
+      <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-0acb8c1c-6d1e-4cbf-bcf4-5e6119e16bb5.mp3" type="audio/mpeg" length="8082314"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep12-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>506</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>11회: 생각은 먼저, 만들기는 손으로, 맡기기는 최소로</title>
+      <description>수요일 배우고 만들기. 교육부·과기정통부 학교 생성형 AI 활용 가이드 3종, 오픈AI 코덱스 클라우드 아이폰 앱 실시간 미리보기, 개인정보위 에이전틱 AI 개인정보 처리 안내서. 만들기 전 세 줄 바로 써먹기와 소크라테스 산파술 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
+      <enclosure url="https://muse.ai/podcasts/media/919361871250796/fffbabf7-ec98-4a62-845c-d8f555969ccb/ep-0f51232b-7f5f-4a86-8e9c-14e0f8452877.mp3" type="audio/mpeg" length="7177014"/>
+      <guid isPermaLink="false">morning-ai-podcast-ep11-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
+      <itunes:duration>449</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>9회: 설계된 존재, 공감의 순서, 멈춰 묻는 용기</title>
       <description>화요일 깊이 있는 2인 대담. 제프리 힌턴의 2026년 경고와 2027년 체르노빌 우려, 진화가 아닌 지적 설계로 태어난 존재, 오픈웨이트 규제 논쟁을 AI 실전 빌더 도프로 님과 짚어 봅니다. 바로 써먹는 세 줄 체크와 프랑켄슈타인·나와 너 인문학 한 스푼, AI와 공존하는 자세를 이야기합니다.</description>
       <enclosure url="https://aidopro.github.io/morning-ai-podcast/episodes/episode-09.mp3" type="audio/mpeg" length="7542033"/>
